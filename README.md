@@ -1,50 +1,79 @@
-# React + TypeScript + Vite
+# Embarcaciones ⛵🌊  
+**Autor:** *Andersson Jaren Flores Ruiz* 🧑‍💻  
+**Carrera:** *Ingeniería de Sistemas* 🎓  
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+## 📌 Sobre el proyecto
+**Embarcaciones** es una aplicación web enfocada en presentar y organizar información relacionada a embarcaciones, con una interfaz moderna, clara y adaptable.  
+El objetivo es ofrecer una experiencia rápida y ordenada para consultar contenido de manera sencilla. 🌐✅
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## ✅ ¿Qué encontrarás aquí?
+- ⛵ Interfaz web para visualizar información de embarcaciones
+- 📋 Secciones organizadas (listados, detalles, etc. según la implementación)
+- 🔎 Navegación simple y consulta rápida
+- 📱 Diseño **responsive** (móvil y escritorio)
+- 🟦 Desarrollo principalmente con **TypeScript**
+- 🎨 Estilos con **CSS**
+- 🟨 Soporte adicional con **JavaScript**
+- 🧱 Estructura base con **HTML**
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+---
 
-- Configure the top-level `parserOptions` property like this:
+## 🛠️ Tecnologías usadas
+- 🟦 **TypeScript**
+- 🎨 **CSS**
+- 🟨 **JavaScript**
+- 🧱 **HTML**
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+---
+
+## 🚀 Cómo ejecutar el proyecto
+
+### ✅ Requisitos
+- Tener instalado **Node.js (LTS)**
+- Un gestor de paquetes: **npm** (recomendado) / **pnpm** / **yarn**
+
+### 1️⃣ Clonar el repositorio
+```bash
+git clone https://github.com/Ander-2oo5/Embarcaciones.git
+cd Embarcaciones
 ```
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
-
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
-
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
+### 2️⃣ Instalar dependencias
+```bash
+npm install
 ```
+
+### 3️⃣ Ejecutar en modo desarrollo
+```bash
+npm run dev
+```
+
+📌 Luego abre la URL que te muestre la terminal (normalmente):
+- `http://localhost:5173` (Vite)
+- o `http://localhost:3000`
+
+### 4️⃣ Compilar para producción
+```bash
+npm run build
+```
+
+### 5️⃣ Ejecutar el proyecto compilado (si aplica)
+```bash
+npm run preview
+# o
+npm run start
+```
+
+---
+
+## 👤 Autor
+**Andersson Jaren Flores Ruiz** 🧑‍💻  
+*Ingeniería de Sistemas* 🎓  
+
+---
+
+⭐ *Hecho con dedicación por* **Andersson Jaren Flores Ruiz**.
