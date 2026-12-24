@@ -1,79 +1,36 @@
-# Embarcaciones ⛵🌊  
-**Autor:** *Andersson Jaren Flores Ruiz* 🧑‍💻  
-**Carrera:** *Ingeniería de Sistemas* 🎓  
+# ⛵ Sistema de Gestión de Embarcaciones — React + TypeScript
+
+Aplicación web *frontend* para el registro, consulta y administración de embarcaciones, construida con **React, TypeScript, Bootstrap, React Router y Axios**.
 
 ---
 
-## 📌 Sobre el proyecto
-**Embarcaciones** es una aplicación web enfocada en presentar y organizar información relacionada a embarcaciones, con una interfaz moderna, clara y adaptable.  
-El objetivo es ofrecer una experiencia rápida y ordenada para consultar contenido de manera sencilla. 🌐✅
+## 🏗️ Arquitectura de Componentes
 
----
+```mermaid
+flowchart LR
+    A[App.tsx + Router] --> B[EmbaForm.tsx<br/>Alta / Edición]
+    A --> C[EmbaList.tsx<br/>Listado y Gestión]
+    B & C --> D[types.ts<br/>Modelos TS]
+    B & C --> E[API REST / Axios]
+```
 
-## ✅ ¿Qué encontrarás aquí?
-- ⛵ Interfaz web para visualizar información de embarcaciones
-- 📋 Secciones organizadas (listados, detalles, etc. según la implementación)
-- 🔎 Navegación simple y consulta rápida
-- 📱 Diseño **responsive** (móvil y escritorio)
-- 🟦 Desarrollo principalmente con **TypeScript**
-- 🎨 Estilos con **CSS**
-- 🟨 Soporte adicional con **JavaScript**
-- 🧱 Estructura base con **HTML**
+## ✨ Funcionalidades Principales
+- **Registro y edición (`EmbaForm`):** Formulario estructurado para gestionar datos de embarcaciones.
+- **Listado y navegación (`EmbaList`):** Vista tabular/tarjetas con **Bootstrap** y enrutamiento mediante **React Router**.
+- **Tipado fuerte (`types.ts`):** Contratos de datos en **TypeScript** e integración con **Axios**.
 
----
+## 🛠️ Stack Técnico
+`React` · `TypeScript` · `Vite` · `Bootstrap` · `React Router` · `Axios`
 
-## 🛠️ Tecnologías usadas
-- 🟦 **TypeScript**
-- 🎨 **CSS**
-- 🟨 **JavaScript**
-- 🧱 **HTML**
+## ⚙️ Ejecución Local
 
----
-
-## 🚀 Cómo ejecutar el proyecto
-
-### ✅ Requisitos
-- Tener instalado **Node.js (LTS)**
-- Un gestor de paquetes: **npm** (recomendado) / **pnpm** / **yarn**
-
-### 1️⃣ Clonar el repositorio
 ```bash
 git clone https://github.com/Ander-2oo5/Embarcaciones.git
 cd Embarcaciones
-```
-
-### 2️⃣ Instalar dependencias
-```bash
 npm install
-```
-
-### 3️⃣ Ejecutar en modo desarrollo
-```bash
 npm run dev
 ```
 
-📌 Luego abre la URL que te muestre la terminal (normalmente):
-- `http://localhost:5173` (Vite)
-- o `http://localhost:3000`
-
-### 4️⃣ Compilar para producción
-```bash
-npm run build
-```
-
-### 5️⃣ Ejecutar el proyecto compilado (si aplica)
-```bash
-npm run preview
-# o
-npm run start
-```
-
----
-
 ## 👤 Autor
-**Andersson Jaren Flores Ruiz** 🧑‍💻  
-*Ingeniería de Sistemas* 🎓  
-
----
-
-⭐ *Hecho con dedicación por* **Andersson Jaren Flores Ruiz**.
+**Andersson Jaren Flores Ruiz** — Egresado de Ingeniería de Sistemas | Full Stack Developer & Data Analyst  
+🌐 [andersonfloresruiz.vercel.app](https://andersonfloresruiz.vercel.app) · 🐙 [github.com/Ander-2oo5](https://github.com/Ander-2oo5)
